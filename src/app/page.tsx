@@ -130,6 +130,26 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── Featured pastoral article ──────────────────────────────── */}
+      <section className="bg-cream">
+        <div className="mx-auto max-w-5xl px-5 py-14 md:py-16" data-reveal>
+          <p className="eyebrow text-gold-deep">From the Bishop</p>
+          <div className="mt-5 border-l-4 border-gold pl-6 sm:pl-8">
+            <h2 className="display max-w-4xl text-[clamp(1.75rem,4.5vw,2.75rem)] leading-tight text-royal-deep">
+              The Bishop and Apostle Epidemic
+            </h2>
+            <p className="max-w-3xl pt-4 leading-relaxed text-ink/80">
+              A biblical examination of title inflation in African American and African church culture by Bishop Mikal D. Boddie, D.Div.
+            </p>
+            <p className="pt-7">
+              <Link href="/teaching/bishop-and-apostle-epidemic" className="btn-royal">
+                Read the article
+              </Link>
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* ── Flyers: his own, newest first; dated ones drop off by themselves ── */}
       {currentFlyers.length > 0 && (
         <section className="royal-field velvet overflow-hidden text-white">
