@@ -35,8 +35,8 @@ export default function Teaching() {
             <a href={church.youtube} target="_blank" rel="noreferrer" className="btn-gold">
               Watch on YouTube
             </a>
-            <a href={church.facebook} target="_blank" rel="noreferrer" className="btn-outline">
-              Facebook
+            <a href={church.facebookMedia} target="_blank" rel="noreferrer" className="btn-outline">
+              HOPE Covenant Media Marketing Ministry
             </a>
           </div>
       </PageHero>
@@ -82,7 +82,7 @@ export default function Teaching() {
                       </p>
                     )}
                     <p className="pt-6">
-                      <a href={church.facebook} target="_blank" rel="noreferrer" className="btn-royal">
+                      <a href={church.facebookMedia} target="_blank" rel="noreferrer" className="btn-royal">
                         Watch on Facebook Live
                       </a>
                     </p>

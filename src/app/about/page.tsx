@@ -163,6 +163,7 @@ export default function About() {
             <p className="display pt-6 text-[clamp(1.35rem,2.8vw,1.75rem)] leading-snug text-gold-light">
               To see people saved, healed, set free, discipled, equipped, empowered, and serving.
             </p>
+            <p className="pt-5 text-white/85">All Pastors and Clergy are welcome.</p>
           </div>
           <div data-reveal>
             <p>
@@ -172,11 +173,11 @@ export default function About() {
               Our Mission
             </h2>
             <p className="pt-6 leading-relaxed text-white/85">
-              Hope Covenant Kingdom Fellowship Inc. is a network of Bishops, Apostles, Prophets,
-              Evangelists, Pastors, and Teachers who purpose to know God through a personal
-              relationship with Jesus Christ; to equip and empower believers through impartation and
-              discipleship; and, by demonstrating God’s love, to reach a hungry world with Jesus Christ
-              through obedience to the Great Commission and the Fivefold Ministry.
+              HOPE Covenant Kingdom Fellowships International is a network of Bishops, Apostles,
+              Prophets, Evangelists, Pastors, and Teachers that purpose to know God through a personal
+              relationship with Jesus Christ, to equip and empower believers through impartation and
+              discipleship. Showing God&apos;s love, we strive to reach a hungry world with Jesus Christ
+              through obedience to the Great Commission and the Fivefold.
             </p>
           </div>
         </div>
@@ -196,6 +197,10 @@ export default function About() {
               <p>
                 We believe every Christian is called to ministry and deserves to be fully equipped to
                 fulfill that calling. <span className="italic text-royal">(2 Corinthians 4:1–5)</span>
+              </p>
+              <p className="font-semibold text-royal-deep">
+                We don&apos;t believe in the “come as you are” church concept. We believe you can come as
+                you are, but not stay as you are.
               </p>
               <p>
                 We are committed to perfecting and empowering people for the Kingdom, serving the

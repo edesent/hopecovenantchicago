@@ -223,8 +223,7 @@ export default function Home() {
             ))}
           </ul>
           <p className="mx-auto max-w-2xl pt-8 text-lg leading-relaxed text-ink/80">
-            We are committed to perfecting and empowering people for the Kingdom, serving the
-            community through faith-sharing, and growing together in God.
+            All Pastors and Clergy are welcome.
           </p>
         </div>
       </section>

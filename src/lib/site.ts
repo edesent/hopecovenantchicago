@@ -62,7 +62,7 @@ export const church = {
   facebook: "https://www.facebook.com/HopeCKF",
   facebookGroup: "https://www.facebook.com/groups/hopeckf",
   /** HOPE COVENANT MEDIA MARKETING MINISTRY — the group on their grant form. */
-  facebookMedia: "https://www.facebook.com/groups/hopeckfmediamministry",
+  facebookMedia: "https://www.facebook.com/share/g/1F8Fi1zxpn/?mibextid=wwXIfr",
   youtube: "https://www.youtube.com/@HopeCKF",
   /**
    * Off until the Bishop confirms where the fellowship meets. The only street
@@ -460,10 +460,10 @@ export const nav: { href: string; label: string; short: string }[] = [
 export const quarters = [
   {
     id: "word",
-    charge: "The open Book",
-    title: "The Word",
+    charge: "The Holy Writ",
+    title: "The Word of God",
     blurb:
-      "A Bible-centered Reformation. Hour-long teaching, chapter and verse, every week — and a seminary classroom behind it.",
+      "A Bible-Centered Fellowship. Apostolic and Episcopal teaching and training; chapters and verses, every week — and the UCCC Education Department classroom structure behind it.",
     href: "/teaching",
   },
   {
@@ -471,7 +471,7 @@ export const quarters = [
     charge: "The descending Dove",
     title: "The Spirit",
     blurb:
-      "Bishops, apostles, prophets, evangelists, pastors and teachers, equipping believers through impartation and discipleship.",
+      "Bishops, Apostles, Prophets, Evangelists, Pastors, and Teachers, equipping believers through impartation and discipleship.",
     href: "/about",
   },
   {

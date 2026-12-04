@@ -9,7 +9,7 @@ import { fmtTime, nowInChurch } from "@/lib/schedule";
 export const metadata: Metadata = {
   title: "Gather With Us",
   description:
-    "How to gather with HOPE Covenant Kingdom Fellowship International in Chicago — online, in the weekly course, and in person.",
+    "Gather online with HOPE Covenant Kingdom Fellowship International for Sunday worship streams and Tuesday teaching.",
 };
 
 const address = `${church.streetNumber} ${church.street}, ${church.city}, ${church.stateCode} ${church.zip}`;
@@ -23,13 +23,13 @@ export default function Visit() {
     <>
       <PageHero
         eyebrow="Gather with us"
-        title="There is room for you here."
+        title="Worship and teaching, live online."
         portrait={{ src: "/photos/bishop-cream-suit.png", width: 480, height: 640, cutout: true, alt: "Bishop Mikal D. Boddie, D.Div., smiling, in a cream double-breasted suit with a gold tie" }}
       >
           <p className="max-w-2xl pt-7 text-lg leading-relaxed text-white/85">
-            We are a small fellowship with a wide reach. Some of us are in the room, some are on the
-            broadcast, and some are pastors in other cities who belong to this family of churches.
-            All three are welcome.
+            HOPE Covenant Kingdom Fellowship International is a family of churches under Apostolic
+            and Episcopal covering. Join the churches under our leadership for worship each Sunday,
+            and Bishop Mikal D. Boddie, D.Div. for teaching each Tuesday.
           </p>
       </PageHero>
 
@@ -53,19 +53,20 @@ export default function Visit() {
             <li className="flex flex-col gap-2 border-t border-royal/15 py-6 sm:flex-row sm:gap-10">
               <p className="time shrink-0 font-semibold text-royal sm:w-56">Sundays</p>
               <div>
-                <p className="display text-2xl text-royal-deep">Worship, streamed live</p>
+                <p className="display text-2xl text-royal-deep">Worship from our family of churches</p>
                 <p className="pt-2 text-ink/70">
-                  Sunday services go out live on our Facebook page.{" "}
+                  We do not hold a Sunday service of our own. We stream worship services from the
+                  many churches under our leadership and covering every Sunday on the HOPE Covenant
+                  Media Marketing Ministry Facebook page.{" "}
                   <a
-                    href={church.facebook}
+                    href="https://www.facebook.com/share/g/1F8Fi1zxpn/?mibextid=wwXIfr"
                     target="_blank"
                     rel="noreferrer"
                     className="underline decoration-gold underline-offset-4"
                   >
-                    Follow us there
-                  </a>{" "}
-                  and you will see it start. Call or write if you would like to come in person —
-                  we will tell you exactly where and when to meet us.
+                    Watch on Facebook Live
+                  </a>
+                  .
                 </p>
               </div>
             </li>
