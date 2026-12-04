@@ -3,7 +3,7 @@ import Image from "next/image";
 import PageHero from "@/components/PageHero";
 import Link from "next/link";
 import Phone from "@/components/Phone";
-import { church, events, pastor, services } from "@/lib/site";
+import { church, events, services } from "@/lib/site";
 import { fmtTime, nowInChurch } from "@/lib/schedule";
 
 export const metadata: Metadata = {
@@ -161,26 +161,39 @@ export default function Visit() {
       <section className="royal-field-flat text-white">
         <div className="mx-auto max-w-5xl px-5 py-16 md:py-20" data-reveal>
           <p className="eyebrow text-gold-light/85">What to expect</p>
-          <div className="grid gap-10 pt-8 sm:grid-cols-3">
-            <div>
-              <h2 className="display text-2xl">Come as you are</h2>
-              <p className="pt-3 leading-relaxed text-white/80">
-                Some dress up, some don’t. Nobody is going to look you over at the door.
-              </p>
-            </div>
-            <div>
-              <h2 className="display text-2xl">Expect the Word</h2>
-              <p className="pt-3 leading-relaxed text-white/80">
-                {pastor.title} {pastor.name} teaches from an open Bible. Bring one, or borrow ours.
-              </p>
-            </div>
-            <div>
-              <h2 className="display text-2xl">You won’t be singled out</h2>
-              <p className="pt-3 leading-relaxed text-white/80">
-                No offering pressure, no standing up in front of everyone. Sit, listen, and talk to
-                us afterwards if you want to.
-              </p>
-            </div>
+          <div className="max-w-4xl pt-8">
+            <h2 className="display text-3xl leading-tight sm:text-4xl">
+              HOPE Covenant Kingdom Fellowship International
+            </h2>
+            <p className="time pt-3 text-sm font-semibold uppercase tracking-[0.18em] text-gold-light sm:text-base">
+              Family of Churches · Chicago, Illinois · USA
+            </p>
+            <p className="max-w-3xl pt-7 text-lg leading-relaxed text-white/85">
+              Hope Covenant Kingdom Fellowship extends a formal invitation to Pastors, Bishops,
+              Apostles, and ministry leaders seeking Apostolic and Episcopal Covering, spiritual
+              order, mentorship, and accountable leadership alignment.
+            </p>
+            <h3 className="eyebrow pt-10 text-gold-light/85">We provide</h3>
+            <ul className="grid gap-x-10 gap-y-4 pt-5 text-lg text-white/90 sm:grid-cols-2">
+              {[
+                "Apostolic Covering",
+                "Episcopal Order & Protocol",
+                "Leadership Development",
+                "Licensing & Ordination",
+                "Consecration & Apostolic Affirmation",
+                "Ministry Mentorship",
+                "Church Leadership Support",
+              ].map((item) => (
+                <li key={item} className="border-t border-white/20 pt-4">
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <p className="pt-10 font-semibold leading-relaxed text-white">
+              Bishop Mikal D. Boddie, D.Div.
+              <br />
+              <span className="font-normal text-white/75">Establishmentarian and Presiding Prelate</span>
+            </p>
           </div>
         </div>
       </section>
