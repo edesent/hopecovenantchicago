@@ -102,8 +102,8 @@ export const pastor = {
  */
 export const leaders = [
   { name: "Bishop Mikal D. Boddie, D.Div.", role: "Establishmentarian and Presiding Prelate", bishop: true },
-  { name: "Bishop Thabugha Moses", role: "Presiding Prelate of the Uganda Eastern Africa Jurisdiction", bishop: true },
-  { name: "Pastor Ben Bakal", role: "International Secretary General", bishop: false },
+  { name: "Bishop Thabugha Moses", role: "Jurisdictional Prelate of Uganda Eastern Africa", bishop: true },
+  { name: "Overseer Ben Bakal", role: "International Secretary General", bishop: false },
 ];
 
 /**
