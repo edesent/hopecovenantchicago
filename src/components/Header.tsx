@@ -19,8 +19,8 @@ export default function Header() {
           <Link href="/" className="flex items-center gap-3">
             <GreatSeal decorative priority sizes="40px" className="h-11 w-auto shrink-0" />
             <span className="leading-none">
-              <span className="display block text-[15px] text-white sm:text-[17px]">HOPE Covenant</span>
-              <span className="block pt-1 text-sm font-semibold tracking-wide text-gold-light/85 sm:text-base">Kingdom Fellowship International</span>
+              <span className="display block text-sm font-semibold tracking-wide text-white sm:text-base">HOPE Covenant</span>
+              <span className="display block pt-1 text-sm font-semibold tracking-wide text-white sm:text-base">Kingdom Fellowship International</span>
             </span>
           </Link>
 
