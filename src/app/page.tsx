@@ -42,7 +42,9 @@ export default function Home() {
               <span className="block pt-1 text-[clamp(1.15rem,3.9vw,2.2rem)] tracking-[0.2em] text-white">
                 Fellowship
               </span>
-              <span className="sr-only"> International</span>
+              <span className="block pt-1 text-[clamp(0.85rem,2.6vw,1.4rem)] tracking-[0.25em] text-white">
+                International
+              </span>
             </h1>
             <div className="gold-orn mx-auto mt-5 max-w-md" aria-hidden="true">
               <i />
