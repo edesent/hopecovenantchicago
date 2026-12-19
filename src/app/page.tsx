@@ -34,15 +34,15 @@ export default function Home() {
           <div className="pb-4 text-center md:pb-20">
             <Crown uid="hero" className="mx-auto w-[clamp(84px,14vw,120px)]" />
             <h1 className="seal-type pt-3 leading-[0.98] tracking-[0.04em]">
-              <span className="gold-letter block text-[clamp(3.6rem,13vw,7.25rem)]">HOPE</span>
-              <span className="block text-[clamp(2.1rem,7.4vw,4.25rem)] text-white drop-shadow-[0_4px_14px_rgba(0,0,0,0.35)]">
+              <span className="gold-letter block text-[clamp(1.5rem,6vw,3rem)]">HOPE</span>
+              <span className="block text-[clamp(1.5rem,6vw,3rem)] text-white drop-shadow-[0_4px_14px_rgba(0,0,0,0.35)]">
                 Covenant
               </span>
-              <span className="gold-letter block text-[clamp(2.1rem,7.4vw,4.25rem)]">Kingdom</span>
-              <span className="block pt-1 text-[clamp(1.15rem,3.9vw,2.2rem)] tracking-[0.2em] text-white">
+              <span className="gold-letter block text-[clamp(1.5rem,6vw,3rem)]">Kingdom</span>
+              <span className="block pt-1 text-[clamp(1.5rem,6vw,3rem)] tracking-[0.2em] text-white">
                 Fellowship
               </span>
-              <span className="block pt-1 text-[clamp(0.85rem,2.6vw,1.4rem)] tracking-[0.25em] text-white">
+              <span className="block pt-1 text-[clamp(1.5rem,6vw,3rem)] tracking-[0.25em] text-white">
                 International
               </span>
             </h1>
