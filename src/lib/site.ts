@@ -118,7 +118,7 @@ export const boardOfDirectors = [
   { name: "Dr. LaShun V. James", role: "Communications Coordinator" },
   { name: "Sharnay J. Taylor", role: "International Executive Secretary" },
   { name: "Overseer William Evans", role: "Director" },
-  { name: "Apostle Eunita A. Edison", role: "Board Member" },
+  { name: "The Very Rev. Apostle Eunita A. Edison", role: "General Board Member" },
   { name: "Denedra J. Watson", role: "Director" },
 ];
 
