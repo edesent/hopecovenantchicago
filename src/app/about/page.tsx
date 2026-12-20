@@ -273,6 +273,27 @@ export default function About() {
         </div>
       </section>
 
+      {/* ── Board of Directors, texted by the Bishop Dec 20, 2026 ───── */}
+      <section className="bg-paper">
+        <div className="mx-auto max-w-5xl px-5 py-16 text-center md:py-20" data-reveal>
+          <p className="eyebrow text-gold-deep">{church.name}</p>
+          <h2 className="display pt-5 text-[clamp(1.7rem,4vw,2.5rem)] leading-tight text-royal-deep">
+            Board of Directors
+          </h2>
+          <ul className="mt-10 grid gap-px overflow-hidden rounded-sm bg-gold/50 md:grid-cols-3">
+            {boardOfDirectors.map((d) => (
+              <li key={d.name} className="bg-cream px-6 py-8">
+                <p className="display text-lg leading-snug text-royal-deep">
+                  {d.bishop && <span className="pr-1.5 text-gold-deep">✠</span>}
+                  {d.name}
+                </p>
+                <p className="display pt-2 text-[15px] font-normal italic text-ink/70">{d.role}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <section className="bg-cream">
         <div className="mx-auto max-w-4xl px-5 py-16 text-center md:py-20" data-reveal>
           <p className="eyebrow text-gold-deep">Where we are going</p>
