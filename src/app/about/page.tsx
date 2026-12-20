@@ -5,7 +5,7 @@ import GreatSeal from "@/components/GreatSeal";
 import Motto from "@/components/Motto";
 import PageHero from "@/components/PageHero";
 import { Charge, type QuarterId } from "@/components/Seal";
-import { church, leaders, pastor, quarters, standing } from "@/lib/site";
+import { boardOfDirectors, church, leaders, pastor, quarters, standing } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
