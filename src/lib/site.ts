@@ -96,14 +96,30 @@ export const pastor = {
 
 /**
  * Leadership exactly as listed at the foot of their Vision and Mission statement
- * and their History document. (An older flyer and a pasted draft also name
- * Sister Sharnay J. Taylor, International Executive Secretary; both formal
- * documents leave her off, so she is not listed until they confirm.)
+ * and their History document.
  */
 export const leaders = [
   { name: "Bishop Mikal D. Boddie, D.Div.", role: "Establishmentarian and Presiding Prelate", bishop: true },
   { name: "Bishop Thabugha Moses", role: "Jurisdictional Prelate of Uganda Eastern Africa", bishop: true },
   { name: "Overseer Ben Bakal", role: "International Secretary General", bishop: false },
+];
+
+/**
+ * The Board of Directors, texted by Bishop Boddie Dec 20, 2026, word for word
+ * off their own board roster. (Sister Sharnay J. Taylor's seat as International
+ * Executive Secretary is confirmed here — the earlier Leadership footnote about
+ * her is resolved.)
+ */
+export const boardOfDirectors = [
+  { name: "Bishop Mikal D. Boddie, D.Div.", role: "President and CEO", bishop: true },
+  { name: "Elder John Moore", role: "Director of Para-Church Ministries, Campus Pastor" },
+  { name: "Overseer Mary Banks-Moore", role: "Director, Campus Pastor" },
+  { name: "Dr. Faith K. Washington", role: "Administrative Assistant" },
+  { name: "Dr. LaShun V. James", role: "Communications Coordinator" },
+  { name: "Sharnay J. Taylor", role: "International Executive Secretary" },
+  { name: "Overseer William Evans", role: "Director" },
+  { name: "Apostle Eunita A. Edison", role: "Board Member" },
+  { name: "Denedra J. Watson", role: "Director" },
 ];
 
 /**
