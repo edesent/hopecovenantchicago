@@ -331,6 +331,17 @@ export type Flyer = {
 
 export const flyers: Flyer[] = [
   {
+    // Texted by Bishop Boddie Dec 21, 2026, with "Please add our 8th Anniversary."
+    id: "hope-8th-anniversary-2026",
+    src: "/photos/hope-8th-anniversary-2026.webp",
+    width: 900,
+    height: 900,
+    title: "8th Anniversary",
+    note: "Hope Covenant Kingdom Fellowship International · Since January 2018",
+    alt: "8th Anniversary of Hope Covenant Kingdom Fellowship International, Bishop Mikal D. Boddie, D.Div., Establishmentarian and Presiding Prelate, Since January 2018.",
+    endsOn: "2027-01-31",
+  },
+  {
     id: "merry-christmas-bishop-boddie-2026",
     src: "/photos/merry-christmas-bishop-boddie-2026.webp",
     width: 700,
