@@ -77,9 +77,18 @@ export default function About() {
               ))}
             </ul>
             <p className="max-w-2xl pt-6 leading-relaxed text-ink/80">
-              His overall mission is to demonstrate God’s love and the proclamation of the Gospel of
-              Jesus Christ, through obedience to the Great Commission and the maturing of Five-fold
-              leadership within the Body of Christ.
+              Bishop Boddie is to be commended for his integrity, professionalism, concern for the
+              members of the body of Christ, and quality of effective Gospel ministry. He is a man of
+              God that exhibits zeal to reach the lost by offering sound Biblical Teaching of the Holy
+              Scripture. He plans well and works diligently at strengthening the Body of Christ, and is
+              well organized.
+            </p>
+            <p className="max-w-2xl pt-6 leading-relaxed text-ink/80">
+              He handles detailed work with skill and accuracy, while positively influencing and
+              instilling growth within the Body of Christ, impacting the Kingdom of God present and
+              future generations. His overall mission is to demonstrate God’s love and the proclamation
+              of the Gospel of Jesus Christ, through obedience to the Great Commission and the maturing
+              of Five-fold leadership within the Body of Christ.
             </p>
             <div className="grid max-w-xl grid-cols-2 gap-5 pt-10">
               <figure className="flex flex-col items-center rounded-sm border border-gold/40 bg-white p-4 text-center">
