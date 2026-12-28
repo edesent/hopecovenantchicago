@@ -331,6 +331,26 @@ export type Flyer = {
 
 export const flyers: Flyer[] = [
   {
+    // Texted by Bishop Boddie Dec 28, 2026, with "Grace and Peace Elijah."
+    id: "ecclesiastical-heraldry-portfolio",
+    src: "/photos/ecclesiastical-heraldry-portfolio.webp",
+    width: 700,
+    height: 1049,
+    title: "Ecclesiastical Heraldry Portfolio",
+    note: "The Episcopal Seal, the Coat of Arms, and the Motto",
+    alt: "Hope Covenant Kingdom Fellowship International, Family of Churches: Ecclesiastical Heraldry Portfolio. Ecclesiastical heraldry is the traditional system of heraldic symbols and insignia used by clergy, bishops, and other leaders within the Christian Church to visually represent their office, authority, and theological mission. The Episcopal Seal: the bishop's personal seal is used for official documents and communications. It features the bishop's coat of arms surrounded by his name and sometimes a motto. The Coat of Arms: represents the bishop's diocesan or personal arms. The shield contains symbols reflecting his faith, mission, and ministry, typically topped with a mitre and a cross, surrounded by a galero (ecclesiastical hat) with tassels. Motto and Insignia: includes a Latin motto and symbols indicating the bishop's authority and pastoral role. Tassels and cords above the shield indicate rank, green for bishops (with six tassels per side) and red for cardinals. A cohesive and symbolic visual identity that represents the bishop's spiritual authority in exciting life and mission of the church he leads.",
+  },
+  {
+    // Texted by Bishop Boddie Dec 28, 2026, with "Grace and Peace Elijah."
+    id: "seals-heraldic-symbols-notice",
+    src: "/photos/seals-heraldic-symbols-notice.webp",
+    width: 700,
+    height: 1050,
+    title: "Important Notice About Seals and Heraldic Symbols",
+    note: "Hope Covenant Kingdom Fellowship International",
+    alt: "Important Notice About Seals and Heraldic Symbols. Official Use Only: seals are designated for official publications, stationery, and formal documents. Control over Usage: organizations, including dioceses and the national church, control the use of their symbols to protect legal rights and ensure proper representation. Authorization Required: using such symbols without permission can be considered unauthorized and potentially violates organizational policies. Best Practice: if using a design that closely resembles an official diocesan or national church symbol, seek written permission or redesign to be clearly non-official. Hope Covenant Kingdom Fellowship International, Bishop Mikal D. Boddie, D.Div., Establishmentarian and Servant Leader.",
+  },
+  {
     // Texted by Bishop Boddie Dec 21, 2026, with "Please add our 8th Anniversary."
     id: "hope-8th-anniversary-2026",
     src: "/photos/hope-8th-anniversary-2026.webp",
