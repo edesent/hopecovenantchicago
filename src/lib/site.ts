@@ -331,6 +331,16 @@ export type Flyer = {
 
 export const flyers: Flyer[] = [
   {
+    // Texted by Bishop Boddie Dec 28, 2026: "Please don't forget this one."
+    id: "ministerial-title-protocol",
+    src: "/photos/ministerial-title-protocol.webp",
+    width: 700,
+    height: 875,
+    title: "Correct and Incorrect Ministerial Title Protocol",
+    note: "“Let all things be done decently and in order.” — 1 Corinthians 14:40",
+    alt: "Correct and Incorrect Ministerial Title Protocol. “Let all things be done decently and in order.” 1 Corinthians 14:40. Incorrect examples include: PST instead of Pastor. EV instead of Evangelist. BS or Bs instead of Bishop. AP or Ap instead of Apostle. PR instead of Prophet. OVS instead of Overseer. We must never allow modern trends to diminish the dignity of sacred offices or replace the established standards of apostolic and episcopal order. Bishop Mikal D. Boddie, D.Div., Establishmentarian and Presiding Prelate. Hope Covenant Kingdom Fellowship International, Family of Churches.",
+  },
+  {
     // Texted by Bishop Boddie Dec 28, 2026, with "Grace and Peace Elijah."
     id: "ecclesiastical-heraldry-portfolio",
     src: "/photos/ecclesiastical-heraldry-portfolio.webp",
