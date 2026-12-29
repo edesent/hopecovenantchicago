@@ -289,6 +289,15 @@ export default function About() {
           <h2 className="display pt-5 text-[clamp(1.7rem,4vw,2.5rem)] leading-tight text-royal-deep">
             Board of Directors
           </h2>
+          {/* Their own board flyer, texted by the Bishop Dec 28, 2026: "Our Board of Directors." */}
+          <Image
+            src="/photos/board-of-directors-2026.webp"
+            alt="Hope Covenant Kingdom Fellowship International Board of Directors, with photographs of the seven board members: Bishop Mikal D. Boddie, D.Div., President; Dr. Faith K. Washington, Administrative Assistant; Sharnay J. Taylor, International Executive Secretary; Dr. LaShun V. James, Communications Coordinator; Elder John Moore, Para-Church Ministry, Director and Campus Pastor; Overseer Mary Banks-Moore, Para-Church Ministry, Campus Pastor; and Apostle Eunita A. Edison, Director."
+            width={900}
+            height={1125}
+            sizes="(min-width: 768px) 32rem, 100vw"
+            className="mx-auto mt-10 h-auto w-full max-w-lg rounded-sm border border-gold/50"
+          />
           <ul className="mt-10 grid gap-px overflow-hidden rounded-sm bg-gold/50 md:grid-cols-3">
             {boardOfDirectors.map((d) => (
               <li key={d.name} className="bg-cream px-6 py-8">

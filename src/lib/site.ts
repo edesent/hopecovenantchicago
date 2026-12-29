@@ -331,6 +331,16 @@ export type Flyer = {
 
 export const flyers: Flyer[] = [
   {
+    // Texted by Bishop Boddie Dec 28, 2026: "This is the last one, I promise. Our Board of Directors."
+    id: "board-of-directors-2026",
+    src: "/photos/board-of-directors-2026.webp",
+    width: 900,
+    height: 1125,
+    title: "Board of Directors",
+    note: "Hope Covenant Kingdom Fellowship International",
+    alt: "Hope Covenant Kingdom Fellowship International Board of Directors, with photographs of the seven board members. Bishop Mikal D. Boddie, D.Div., President. Dr. Faith K. Washington, Administrative Assistant. Sharnay J. Taylor, International Executive Secretary. Dr. LaShun V. James, Communications Coordinator. Elder John Moore, Para-Church Ministry, Director and Campus Pastor. Overseer Mary Banks-Moore, Para-Church Ministry, Campus Pastor. Apostle Eunita A. Edison, Director.",
+  },
+  {
     // Texted by Bishop Boddie Dec 28, 2026: "Please don't forget this one."
     id: "ministerial-title-protocol",
     src: "/photos/ministerial-title-protocol.webp",
