@@ -437,13 +437,14 @@ export const flyers: Flyer[] = [
     endsOn: "2026-12-13",
   },
   {
+    // Bishop Boddie texted this updated "Happy New Year" version Dec 30, 2026, and asked to add it with Eli's link so visitors can go straight to his site.
     id: "eli-church-website-ad",
-    src: "/photos/eli-church-website-ad.webp",
-    width: 700,
-    height: 905,
+    src: "/photos/eli-church-website-ad-2027.webp",
+    width: 900,
+    height: 1164,
     title: "A website that looks like your church",
-    note: "$29 a month · Call or text Eli: (401) 486-6714",
-    alt: "A website that looks like your church, $29 a month, the rate you start at is the rate you keep. Online giving with Givelify, Cash App or Tithe.ly. Your sermons from YouTube or Facebook. A free design for your church before you pay anything. See the churches: elijahdesent.com/church-websites. Call or text Eli: (401) 486-6714.",
+    note: "Happy New Year! $29 a month · Call or text Eli: (401) 486-6714",
+    alt: "A website that looks like your church. Happy New Year! $29 a month, the rate you start at is the rate you keep. Online giving with Givelify, Cash App or Tithe.ly. Your sermons from YouTube or Facebook. A free design for your church before you pay anything. See the churches: elijahdesent.com/church-websites. Call or text Eli: (401) 486-6714.",
     href: "https://www.elijahdesent.com/church-websites",
   },
   {
