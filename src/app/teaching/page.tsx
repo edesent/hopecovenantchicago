@@ -132,18 +132,27 @@ export default function Teaching() {
         </div>
       </section>
 
-      {/* The one UCCC item the Bishop asked to show: his own Education Department flyer,
-          exactly as he sent it (Nov 16, 2026). Use nothing else from the UCCC or its website. */}
+      {/* UCCC items the Bishop personally sent and asked to show: his own Education Department
+          flyer (Nov 16, 2026) and his Leadership Spotlight flyer (Dec 30, 2026). These are his
+          own material, not pulled from the UCCC or its website — do not add anything else from there. */}
       <section className="bg-cream">
         <div className="mx-auto grid max-w-5xl items-center gap-10 px-5 py-16 md:grid-cols-[1fr_1.1fr] md:py-20">
-          <div className="flex justify-center" data-reveal>
+          <div className="flex flex-col items-center gap-6 sm:flex-row sm:items-start sm:justify-center" data-reveal>
             <Image
               src="/photos/uccc-education-illinois.jpg"
               alt="Flyer: United Covenant Churches of Christ, Education Department – Illinois. Bishop G. E. Livingston, Presiding Prelate, and Bishop Mikal D. Boddie, State Director of Education – Illinois. Seeking a liaison from every Illinois church; office 773-924-2790, cell 773-569-6546, Bishopmboddie@gmail.com."
               width={698}
               height={957}
-              sizes="(min-width: 768px) 420px, 90vw"
-              className="w-full max-w-[420px] rounded-sm border border-gold/60 shadow-[0_18px_40px_rgba(0,0,0,0.25)]"
+              sizes="(min-width: 768px) 210px, 44vw"
+              className="w-full max-w-[210px] rounded-sm border border-gold/60 shadow-[0_18px_40px_rgba(0,0,0,0.25)]"
+            />
+            <Image
+              src="/photos/uccc-leadership-spotlight-boddie.jpg"
+              alt="Flyer: United Covenant Churches of Christ, Midwest Region, Leadership Spotlight — Bishop Mikal Boddie, State of Illinois Director of Education."
+              width={1100}
+              height={736}
+              sizes="(min-width: 768px) 210px, 44vw"
+              className="w-full max-w-[210px] rounded-sm border border-gold/60 shadow-[0_18px_40px_rgba(0,0,0,0.25)]"
             />
           </div>
           <div data-reveal>
