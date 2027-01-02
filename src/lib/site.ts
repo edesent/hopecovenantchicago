@@ -203,6 +203,25 @@ export type SpecialEvent = {
 
 export const events: SpecialEvent[] = [
   {
+    // Texted by Bishop Boddie Jan 2, 2027, with "Please add these two photos at your earliest convenience."
+    id: "bishop-boddie-annual-birthday-2027",
+    title: "Annual Birthday Celebration — Honoring Bishop Mikal D. Boddie, D.Div.",
+    start: "2027-02-21",
+    endsOn: "2027-02-21",
+    when: "Sunday, Feb 21 · 3:00 pm",
+    time24: "15:00",
+    summary: "Many guests to appear. With Bishop A. D. Gibson (Worship Expeditor) and Bishop Antoine J. Goffin (Word-Bearer).",
+    place: "Holy Trinity M. B. Church #2, 5416 South Calumet Ave., Chicago, IL 60615",
+    href: "/visit",
+    kind: "event",
+    flyer: {
+      src: "/photos/bishop-boddie-annual-birthday-2027.webp",
+      width: 800,
+      height: 1000,
+      alt: "Annual Birthday Celebration, honoring Bishop Mikal D. Boddie, D.Div. Sunday, February 21st, 3:00pm. Many guests to appear. Bishop A. D. Gibson, Worship Expeditor. Bishop Antoine J. Goffin, Word-Bearer. Holy Trinity M.B. Church #2, 5416 South Calumet Ave., Chicago, Illinois 60615.",
+    },
+  },
+  {
     id: "sacraments",
     title: "Apostolic Summit 2026 — The Sacraments",
     start: "2026-11-10",
@@ -330,6 +349,28 @@ export type Flyer = {
 };
 
 export const flyers: Flyer[] = [
+  {
+    // Texted by Bishop Boddie Jan 2, 2027, with "Please add these two photos at your earliest convenience."
+    id: "bishop-boddie-annual-birthday-2027",
+    src: "/photos/bishop-boddie-annual-birthday-2027.webp",
+    width: 800,
+    height: 1000,
+    title: "Annual Birthday Celebration",
+    note: "Honoring Bishop Mikal D. Boddie, D.Div. · Sun, Feb 21 · 3:00 pm",
+    alt: "Annual Birthday Celebration, honoring Bishop Mikal D. Boddie, D.Div. Sunday, February 21st, 3:00pm. Many guests to appear. Bishop A. D. Gibson, Worship Expeditor. Bishop Antoine J. Goffin, Word-Bearer. Holy Trinity M.B. Church #2, 5416 South Calumet Ave., Chicago, Illinois 60615.",
+    endsOn: "2027-02-21",
+  },
+  {
+    // Texted by Bishop Boddie Jan 2, 2027, with "Please add these two photos at your earliest convenience."
+    id: "happy-new-year-sabrina-smart-2027",
+    src: "/photos/happy-new-year-sabrina-smart-2027.webp",
+    width: 800,
+    height: 875,
+    title: "Happy New Year",
+    note: "From Minister Sabrina Smart, Director of Women's Ministries",
+    alt: "Happy New Year from Hope Covenant Kingdom Fellowship International, Minister Sabrina Smart, Director of Women's Ministries.",
+    endsOn: "2027-01-08",
+  },
   {
     // Texted by Bishop Boddie Dec 28, 2026: "This is the last one, I promise. Our Board of Directors."
     id: "board-of-directors-2026",
